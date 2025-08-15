@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>High Accuracy Signal Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Live Signal Bot</h1>
+    <div class="controls">
+      <label for="currency">Currency Pair:</label>
+      <select id="currency"></select>
+      <label for="timeframe">Timeframe:</label>
+      <select id="timeframe">
+        <option value="5s">5 Seconds</option>
+        <option value="30s">30 Seconds</option>
+        <option value="1m">1 Minute</option>
+      </select>
+    </div>
+    <div class="signal-display">
+      <h2>Signal:</h2>
+      <span id="signal">Waiting for data...</span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
